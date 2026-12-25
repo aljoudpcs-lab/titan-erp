@@ -1,2 +1,29 @@
-# titan-erp
-TITAN Smart Solutions — a multi-sector ERP: sales &amp; inventory, purchases, POS, double-entry accounting, e-invoicing and reports. Runs on Windows, offline. This free trial (30 days) is available to download and try. Activation &amp; support: TITAN smart solutions — WhatsApp 962780525632.
+## 🏢 TITAN Smart Solutions — النسخة التجريبية (ويندوز)
+
+نظام إدارة أعمال (ERP) متعدد القطاعات: مبيعات ومخزون، مشتريات، نقطة بيع،
+محاسبة بالقيد المزدوج، تقارير، وفوترة إلكترونية — يعمل بلا إنترنت على ويندوز.
+
+### 📦 التنزيل والتثبيت
+1. نزّل الملف **TITAN_Smart_Solutions_Setup_1.5.1.zip** بالأسفل.
+2. فُكّ الضغط (Extract)، ثم شغّل ملف **التثبيت (.exe)**.
+3. إذا ظهرت رسالة «Windows protected your PC» اضغط **More info ← Run anyway**
+   (تظهر لأن البرنامج جديد وغير موقّع بشهادة تجارية — وهذا طبيعي).
+
+### 🧪 حدود النسخة التجريبية
+- المدة: **30 يوماً** · مستخدم واحد · حتى **20 سجلاً** · علامة مائية.
+- وحدات المحاسبة وتعدد العملات مقفلة في التجريبي.
+- بياناتك تُحفظ منفصلة عن البرنامج ولا تُفقد عند الترقية.
+
+### 💻 المتطلبات
+ويندوز 10 أو 11 (64-بت) · ذاكرة 4GB+ · مساحة 500MB.
+
+### ✅ التحقق من أصالة الملف (SHA-256)
+```
+zip: 0bce6ce882377911980dd609063aaa053753c6fad32efc8c15b71efec65899ec
+```
+تحقّق على ويندوز:
+`Get-FileHash TITAN_Smart_Solutions_Setup_1.5.1.zip -Algorithm SHA256`
+
+### 📞 للتفعيل والدعم
+TITAN smart solutions — Luai M. Azab
+واتساب: https://wa.me/962780525632 · بريد: aljoudpcs@gmail.com
