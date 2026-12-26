@@ -1,10 +1,10 @@
 ## 🏢 TITAN Smart Solutions — النسخة التجريبية (ويندوز)
 
-نظام إدارة أعمال (ERP) متعدد القطاعات: مبيعات ومخزون، مشتريات، نقطة بيع،
-محاسبة بالقيد المزدوج، تقارير، وفوترة إلكترونية — يعمل بلا إنترنت على ويندوز.
+نظام تخطيط موارد مؤسسات (ERP) شامل متعدد القطاعات — مبيعات، مخزون، محاسبة بالقيد المزدوج، نقطة بيع، موارد بشرية، وفوترة إلكترونية (ZATCA السعودية / جوفوترة الأردن). يعمل على ويندوز 10/11
+Comprehensive multi-sector ERP — sales, inventory, double-entry accounting, POS, HR, and e-invoicing (Saudi ZATCA / Jordan JoFotara). Runs on Windows and the cloud.
 
 ### 📦 التنزيل والتثبيت
-1. نزّل الملف **TITAN_Smart_Solutions_Setup_1.5.1.zip** بالأسفل.
+1. نزّل الملف **TITAN_Smart_Solutions_Setup_1.6.0.zip** بالأسفل.
 2. فُكّ الضغط (Extract)، ثم شغّل ملف **التثبيت (.exe)**.
 3. إذا ظهرت رسالة «Windows protected your PC» اضغط **More info ← Run anyway**
    (تظهر لأن البرنامج جديد وغير موقّع بشهادة تجارية — وهذا طبيعي).
@@ -22,7 +22,7 @@
 zip: 0bce6ce882377911980dd609063aaa053753c6fad32efc8c15b71efec65899ec
 ```
 تحقّق على ويندوز:
-`Get-FileHash TITAN_Smart_Solutions_Setup_1.5.1.zip -Algorithm SHA256`
+`Get-FileHash TITAN_Smart_Solutions_Setup_1.6.0.zip -Algorithm SHA256`
 
 ### 📞 للتفعيل والدعم
 TITAN smart solutions — Luai M. Azab
